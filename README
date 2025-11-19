@@ -1,0 +1,11 @@
+Calculates semantic similarity scores between prompts and responses using Cross-Encoders and Bi-Encoders.
+
+1. Install Dependencies
+install sentence-transformers and pandas
+
+2. Run Scripts
+Cross-Encoder Models (slower, higher accuracy)
+python crossEncoderSimilarity.py
+
+Bi-Encoder Models (faster, lower latency)
+python biEncoderSimilarity.py
